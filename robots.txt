@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ritvikdayal.github.io/featherwall/sitemap.xml
+Sitemap: https://ritvikdayal.github.io/spacelaunch/sitemap.xml
